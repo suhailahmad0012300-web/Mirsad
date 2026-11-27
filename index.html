@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071522">
+  <meta name="description" content="مرصاد: منصة عربية توعوية لفحص مؤشرات الاحتيال في الرسائل والروابط.">
+  <title>مرصاد | افحص قبل أن تثق</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="analysis.js" defer></script>
+  <script src="ai-adapter.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">انتقل إلى المحتوى</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="مرصاد، الصفحة الرئيسية">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none">
+            <path d="M20 3.5 34 9v9.1c0 8.7-5.8 15.1-14 18.4-8.2-3.3-14-9.7-14-18.4V9l14-5.5Z" stroke="currentColor" stroke-width="2"/>
+            <path d="m13.5 20.5 4.2 4.2 8.8-9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand-name">مرصاد<span> MIRSAD</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="افتح قائمة التنقل" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="التنقل الرئيسي">
+        <a href="#home" class="nav-link is-active">الرئيسية</a>
+        <a href="#message-check" class="nav-link">فحص رسالة</a>
+        <a href="#url-check" class="nav-link">فحص رابط</a>
+        <a href="#how-it-works" class="nav-link">كيف يعمل</a>
+        <a href="#about" class="nav-link">عن المشروع</a>
+      </nav>
+      <a class="header-cta" href="#message-check">ابدأ الفحص <span aria-hidden="true">←</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero section" id="home">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="pulse-dot"></span> وعي رقمي يبدأ بخطوة</div>
+          <h1>قبل أن تثق برسالة،<br><span>تأكد مع مرصاد.</span></h1>
+          <p class="hero-description">افحص الرسائل والروابط المشبوهة بالعربية. تعرّف على إشارات الخطر، وافهم سبب ظهورها، ثم اختر خطوتك التالية بوعي.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#message-check">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5.75A2.75 2.75 0 0 1 7.75 3h8.5A2.75 2.75 0 0 1 19 5.75v8.5A2.75 2.75 0 0 1 16.25 17H10l-5 4V5.75Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 8h6M9 11.5h4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+              افحص رسالة
+            </a>
+            <a class="button button-secondary" href="#url-check">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13.5a4 4 0 0 0 5.66 0l2.5-2.5a4 4 0 0 0-5.66-5.66l-1.42 1.42M14 10.5a4 4 0 0 0-5.66 0l-2.5 2.5a4 4 0 0 0 5.66 5.66l1.42-1.42" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+              افحص رابطاً
+            </a>
+          </div>
+          <div class="hero-note"><span aria-hidden="true">ⓘ</span> الفحص إرشادي ولا يضمن أن المحتوى آمن.</div>
+        </div>
+        <div class="hero-visual" aria-label="تصور بصري لمؤشرات فحص رقمية">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="orbit orbit-three"></div>
+          <div class="visual-shield">
+            <svg viewBox="0 0 100 100" fill="none" aria-hidden="true">
+              <path d="M50 9 82 22v20.8c0 19.8-13.3 34.4-32 41.9-18.7-7.5-32-22.1-32-41.9V22L50 9Z" stroke="currentColor" stroke-width="2.2"/>
+              <path d="M37 50.5 46 59l18-20" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="signal-card signal-top"><span class="signal-icon">⌁</span><span><b>تحليل توعوي</b><small>قواعد واضحة ومفسّرة</small></span><i class="signal-check">✓</i></div>
+          <div class="signal-card signal-bottom"><span class="signal-icon signal-icon-cyan">↗</span><span><b>خصوصيتك أولاً</b><small>لا نزور الروابط المدخلة</small></span></div>
+          <span class="visual-tag tag-one">رسالة</span><span class="visual-tag tag-two">رابط</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="مبادئ مرصاد">
+      <div class="container trust-grid">
+        <div><span class="trust-icon">◈</span><span>تحليل محلي بقواعد واضحة</span></div>
+        <div><span class="trust-icon">◎</span><span>لا حاجة إلى حساب أو بيانات شخصية</span></div>
+        <div><span class="trust-icon">↗</span><span>لا نفتح الروابط التي تفحصها</span></div>
+      </div>
+    </section>
+
+    <section class="section analysis-section" id="message-check">
+      <div class="container">
+        <div class="section-heading">
+          <div><span class="eyebrow">01 — فحص المحتوى</span><h2>هل تبدو الرسالة مريبة؟</h2></div>
+          <p>الصق نص الرسالة كما وصلك. سنبحث عن مجموعة إشارات، لا عن كلمة واحدة، ونوضح لك ما الذي يستحق الانتباه.</p>
+        </div>
+        <div class="analysis-card">
+          <form id="message-form" novalidate>
+            <label class="field-label" for="message-input">نص الرسالة</label>
+            <p class="field-hint" id="message-hint">لا تضع كلمات مرور أو رموز تحقق أو بيانات شخصية في هذا النموذج.</p>
+            <textarea id="message-input" name="message" rows="6" maxlength="5000" dir="auto" aria-describedby="message-hint message-error" placeholder="مثال: وصلتك رسالة تطلب تحديث بياناتك فوراً؟ انسخها هنا لتتعرف على إشاراتها..."></textarea>
+            <div class="field-meta"><span id="message-error" class="field-error" role="alert"></span><span><b id="message-count">0</b> / 5000</span></div>
+            <div class="form-actions">
+              <button class="button button-primary" type="submit"><span>حلّل الرسالة</span><span aria-hidden="true">←</span></button>
+              <label class="sample-control" for="message-samples">أو جرّب عينة</label>
+              <select id="message-samples" aria-label="اختر رسالة تجريبية"><option value="">تحميل العينات...</option></select>
+            </div>
+          </form>
+          <div id="message-result" class="result-slot" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section url-section" id="url-check">
+      <div class="container">
+        <div class="section-heading">
+          <div><span class="eyebrow">02 — فحص العنوان</span><h2>تحقق من الرابط قبل النقر</h2></div>
+          <p>افحص بنية العنوان ومؤشراته الظاهرة. التحليل يجري على النص فقط؛ لن نتصل بالموقع أو نحمّل أي محتوى منه.</p>
+        </div>
+        <div class="analysis-card url-card">
+          <form id="url-form" novalidate>
+            <label class="field-label" for="url-input">الرابط المراد فحصه</label>
+            <p class="field-hint" id="url-hint">أدخل العنوان كاملاً، بما في ذلك https:// أو http://</p>
+            <div class="url-input-wrap"><span aria-hidden="true">↗</span><input id="url-input" name="url" type="text" inputmode="url" maxlength="2048" dir="ltr" autocomplete="off" spellcheck="false" aria-describedby="url-hint url-error" placeholder="https://example.test/page"></div>
+            <div class="field-meta"><span id="url-error" class="field-error" role="alert"></span><span><b id="url-count">0</b> / 2048</span></div>
+            <div class="form-actions">
+              <button class="button button-primary" type="submit"><span>حلّل الرابط</span><span aria-hidden="true">←</span></button>
+              <label class="sample-control" for="url-samples">أو جرّب عينة</label>
+              <select id="url-samples" aria-label="اختر رابطاً تجريبياً"><option value="">تحميل العينات...</option></select>
+            </div>
+          </form>
+          <div id="url-result" class="result-slot" aria-live="polite"></div>
+          <div class="privacy-note"><span aria-hidden="true">◉</span><span><b>الفحص آمن:</b> لا تنقر على الرابط من هنا؛ نقارن خصائص نصه فقط ولا نزوره.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section how-section" id="how-it-works">
+      <div class="container">
+        <div class="section-heading">
+          <div><span class="eyebrow">بخطوات بسيطة</span><h2>مرصاد يشرح، لا يكتفي بالحكم</h2></div>
+          <p>صُمم النموذج ليعرض للمستخدم سبب التنبيه وما يمكنه فعله بعد ذلك، لا ليعده بكشف كل عملية احتيال.</p>
+        </div>
+        <div class="steps-grid">
+          <article class="step-card"><span class="step-number">01</span><span class="step-icon">⌕</span><h3>أدخل المحتوى</h3><p>الصق نص رسالة أو اكتب رابطاً للتحقق من صيغته.</p></article>
+          <article class="step-card"><span class="step-number">02</span><span class="step-icon">◉</span><h3>افهم المؤشرات</h3><p>تبحث قواعد بسيطة عن الاستعجال والطلبات الحساسة وبنية النطاق.</p></article>
+          <article class="step-card"><span class="step-number">03</span><span class="step-icon">✓</span><h3>اختر بحذر</h3><p>راجع التفسير والإرشادات، وتحقق من الجهة عبر قناة مستقلة.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section awareness-section" id="awareness">
+      <div class="container awareness-panel">
+        <div class="awareness-mark" aria-hidden="true">!</div>
+        <div><span class="eyebrow">تذكّر دائماً</span><h2>رمز التحقق لك وحدك.</h2><p>لا تشارك كلمات المرور أو رموز التحقق مع أي شخص. لا تستعجل عند استلام تهديد أو عرض غير متوقع، وتواصل مع الجهة من موقعها أو تطبيقها الرسمي.</p></div>
+        <a class="text-link" href="#message-check">افحص رسالة الآن <span aria-hidden="true">←</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="about">
+    <div class="container footer-main">
+      <div class="footer-brand">
+        <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><path d="M20 3.5 34 9v9.1c0 8.7-5.8 15.1-14 18.4-8.2-3.3-14-9.7-14-18.4V9l14-5.5Z" stroke="currentColor" stroke-width="2"/><path d="m13.5 20.5 4.2 4.2 8.8-9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="brand-name">مرصاد<span> MIRSAD</span></span></a>
+        <p>نموذج توعوي عربي لفحص مؤشرات الاحتيال والتصيد في الرسائل والروابط.</p>
+      </div>
+      <div class="footer-links"><h2>استكشف</h2><a href="#message-check">فحص رسالة</a><a href="#url-check">فحص رابط</a><a href="#how-it-works">كيف يعمل مرصاد</a></div>
+      <div class="footer-disclaimer"><h2>تنويه</h2><p>النتائج إرشادية مبنية على قواعد تجريبية، ولا تمثل ضماناً لسلامة المحتوى أو إدانة مؤكدة له.</p><span class="project-tag">هاكثون شراع 2026 · نموذج أولي</span></div>
+    </div>
+    <div class="container footer-bottom"><span>مرصاد — الوعي هو خط الدفاع الأول.</span><a href="#home">العودة للأعلى ↑</a></div>
+  </footer>
+</body>
+</html>
